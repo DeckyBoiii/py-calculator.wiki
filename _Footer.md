@@ -1,2 +1,1 @@
-***
-- Declan Reid
+Made with ♥︎ by Declan Reid.
